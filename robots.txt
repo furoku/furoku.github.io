@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://furoku.github.io/sitemap.xml
